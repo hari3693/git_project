@@ -143,16 +143,25 @@ In these screenshots, `git-notes.txt` is split across all three Git areas at onc
 | `git diff HEAD` | Working directory vs. Local repo (`HEAD`) | All edits since last commit (`+Line 1`–`3`, `+new line 1`–`2`, `+extra line 1`–`2`)
 
  |
-
 29.	Stage and commit with the message "Update git notes".
 <img width="964" height="672" alt="image" src="https://github.com/user-attachments/assets/212f353a-d894-4069-a21e-9a2b40b8898b" />
+
 Part 4: Undoing Changes with git restore
 31.	Edit devops-notes.txt and write some wrong content, such as "This is a mistake".
+<img width="880" height="265" alt="image" src="https://github.com/user-attachments/assets/625b0222-6b1a-4725-ac9a-b2a88569b126" />
 32.	Run git status, then discard the change with git restore devops-notes.txt.
+<img width="892" height="272" alt="image" src="https://github.com/user-attachments/assets/e79c578d-002e-4197-a216-6052b700c079" />
 33.	Open the file and confirm the change is gone.
+<img width="891" height="420" alt="image" src="https://github.com/user-attachments/assets/586fe533-e885-447b-8499-a3510094e5f6" />
 34.	Edit README.md and stage it with git add README.md.
+<img width="944" height="410" alt="image" src="https://github.com/user-attachments/assets/9cf583de-ae4b-424f-ab2c-3ced2d688fd1" />
 35.	Unstage it using git restore --staged README.md. Run git status to confirm the file is modified but no longer staged.
+<img width="955" height="687" alt="image" src="https://github.com/user-attachments/assets/1269950b-3b24-4fba-aa28-aa2182c258d8" />
+note - the stage is changed from stagged area to working directory area but the content of the file remains unchanged.
 36.	Discard the edit as well with git restore README.md.
+<img width="885" height="272" alt="image" src="https://github.com/user-attachments/assets/07192d93-6fc6-4c8a-88c6-ac35c0c22728" />
+note - the last line(now running the part - 4
+Undoing changes with git restore) that was added is removed now.
 Part 5: Undoing Commits with git reset
 37.	Add a new line to README.md, then stage and commit it as "Update README".
 38.	Add a new line to devops-notes.txt, then stage and commit it as "Update devops notes".
