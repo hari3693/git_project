@@ -16,15 +16,20 @@ Part 1: Setup and Configuration
 1.	Configure your identity:
 •	git config --global user.name "Your Name"
 <img width="734" height="132" alt="image" src="https://github.com/user-attachments/assets/b290e6f0-2193-4c75-ba9c-9702e7b3021e" />
+configuring the username to git
 •	git config --global user.email "you@example.com"
 <img width="720" height="175" alt="image" src="https://github.com/user-attachments/assets/b0a5d900-12f8-40b8-bb53-e6cbb3d86bc4" />
+configuring the email id to git
 3.	Verify it with git config --list.
 <img width="728" height="370" alt="image" src="https://github.com/user-attachments/assets/b6f7ba40-25ea-4041-8cfc-4093d96a8005" />
+it displays the username and email that you configured
 5.	Create a folder named my-notes and move into it.
 <img width="803" height="175" alt="image" src="https://github.com/user-attachments/assets/3095f44e-9acd-4908-8582-66f838c6ae80" />
+we created the working directory(folder) and cd into it
 7.	Initialize a repository with git init.
 <img width="1095" height="137" alt="image" src="https://github.com/user-attachments/assets/c817f241-0388-4a88-a38b-3531effda446" />
 <img width="1242" height="267" alt="image" src="https://github.com/user-attachments/assets/86864ac9-80ac-41f5-a720-696729ee62b1" />
+after initialing the working directory with git init command - it creates the .git directory
 9.	Run git status and note what it says.
 <img width="875" height="145" alt="image" src="https://github.com/user-attachments/assets/3dc4fb70-2b8c-4bb7-9737-64721a02abe2" />
 It is telling that it is on the master branch and no commits yet.
